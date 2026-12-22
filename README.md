@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Bintou!
 
-<!--
-**Bintouba/Bintouba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Master's student in Data Science at Minnesota State University, Mankato, with experience in machine learning, statistical modeling, predictive analytics, big data systems, and business intelligence.
 
-Here are some ideas to get you started:
+My projects span the data lifecycle, from data preparation and exploratory analysis to predictive modeling, distributed data processing, and interactive analytics. I enjoy exploring complex datasets, asking meaningful questions, uncovering patterns, and developing data-driven solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+
+- Data Science & Machine Learning
+- Statistical Modeling & Predictive Analytics
+- Big Data & Distributed Computing
+- Data Analytics & Business Intelligence
+
+### Technical Toolkit
+
+- **Programming:** Python, R, SQL
+- **Data Analysis:** Pandas, NumPy, Exploratory Data Analysis, Data Preparation, Feature Engineering
+- **Machine Learning & Statistics:** Scikit-learn, Spark MLlib, Predictive Modeling, Statistical Inference, Hypothesis Testing, Model Evaluation
+- **Big Data & Distributed Computing:** Apache Spark, Apache Kafka, Hadoop HDFS
+- **Databases:** MySQL, MongoDB, Cassandra
+- **Visualization & Business Intelligence:** Power BI, Streamlit, Matplotlib, Excel
+- **Tools & Automation:** Docker, GitHub, Jupyter Notebook, Power Automate
+
+### Connect with Me
+
+[LinkedIn](https://linkedin.com/in/bintouba)
