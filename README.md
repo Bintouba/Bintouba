@@ -2,7 +2,7 @@
 
 I'm a Master's student in Data Science at Minnesota State University, Mankato, with experience in machine learning, statistical modeling, predictive analytics, big data systems, and business intelligence.
 
-My projects span the data lifecycle, from data preparation and exploratory analysis to predictive modeling, distributed data processing, and interactive analytics. I enjoy exploring complex datasets, asking meaningful questions, uncovering patterns, and developing data-driven solutions to real-world problems.
+Through my projects, I work with data at different stages, from data preparation and exploratory analysis to predictive modeling, distributed data processing, and interactive analytics. I enjoy exploring complex datasets, asking meaningful questions, uncovering patterns, and developing data-driven solutions to real-world problems.
 
 ### Areas of Interest
 
